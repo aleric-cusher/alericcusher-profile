@@ -140,11 +140,12 @@ export default function About() {
           <h2 className="text-3xl font-bold mb-8">Beyond Code</h2>
           <div className="bg-primary-card rounded-lg p-6 border border-primary-card">
             <p className="text-text-secondary">
-              When I&apos;m not building AI systems, you might find me{' '}
-              <span className="text-accent font-medium">slacklining</span> — balancing on a
-              narrow webbing suspended between two points. It&apos;s a great way to practice focus,
-              patience, and maintaining equilibrium, skills that translate surprisingly well to
-              software engineering!
+              When I&apos;m not building AI systems, you might find me playing{' '}
+              <span className="text-accent font-medium">badminton</span>,{' '}
+              <span className="text-accent font-medium">skateboarding</span>, or trying my hand at{' '}
+              <span className="text-accent font-medium">slacklining</span>. Whether it&apos;s quick reflexes on the court,
+              balance on a board, or focus on a webbing line, these activities keep me grounded
+              and remind me that mastery comes through practice and persistence!
             </p>
           </div>
         </motion.section>
