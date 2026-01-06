@@ -1,26 +1,73 @@
 @import "tailwindcss";
-
-:root {
-	--background: #ffffff;
-	--foreground: #171717;
-}
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap');
 
 @theme inline {
-	--color-background: var(--background);
-	--color-foreground: var(--foreground);
-	--font-sans: var(--font-geist-sans);
-	--font-mono: var(--font-geist-mono);
-}
+	/* Custom color palette */
+	--color-primary-bg: #0f172a;
+	--color-primary-card: #1e293b;
+	--color-accent: #06b6d4;
+	--color-accent-bright: #0ea5e9;
+	--color-text-primary: #f1f5f9;
+	--color-text-secondary: #94a3b8;
 
-@media (prefers-color-scheme: dark) {
-	:root {
-		--background: #0a0a0a;
-		--foreground: #ededed;
+	/* Font families */
+	--font-sans: 'Inter', system-ui, sans-serif;
+	--font-mono: 'JetBrains Mono', monospace;
+
+	/* Animations */
+	--animate-fade-in: fadeIn 0.6s ease-in-out;
+	--animate-slide-up: slideUp 0.6s ease-out;
+
+	@keyframes fadeIn {
+		0% { opacity: 0; }
+		100% { opacity: 1; }
+	}
+
+	@keyframes slideUp {
+		0% {
+			transform: translateY(20px);
+			opacity: 0;
+		}
+		100% {
+			transform: translateY(0);
+			opacity: 1;
+		}
 	}
 }
 
 body {
-	background: var(--background);
-	color: var(--foreground);
-	font-family: Arial, Helvetica, sans-serif;
+	background: theme('colors.primary.bg');
+	color: theme('colors.text.primary');
+	font-family: theme('fontFamily.sans');
+	margin: 0;
+	min-height: 100vh;
+	-webkit-font-smoothing: antialiased;
+	-moz-osx-font-smoothing: grayscale;
+}
+
+h1, h2, h3, h4, h5, h6 {
+	font-weight: 600;
+}
+
+/* Custom utility classes */
+.text-gradient {
+	background: linear-gradient(to right, theme('colors.accent'), theme('colors.accent.bright'));
+	-webkit-background-clip: text;
+	background-clip: text;
+	color: transparent;
+}
+
+.container-custom {
+	max-width: 72rem;
+	margin-left: auto;
+	margin-right: auto;
+	padding-left: 1.5rem;
+	padding-right: 1.5rem;
+}
+
+@media (min-width: 768px) {
+	.container-custom {
+		padding-left: 2rem;
+		padding-right: 2rem;
+	}
 }
