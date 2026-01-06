@@ -140,9 +140,9 @@ export default function About() {
           <h2 className="text-3xl font-bold mb-8">Beyond Code</h2>
           <div className="bg-primary-card rounded-lg p-6 border border-primary-card">
             <p className="text-text-secondary">
-              When I'm not building AI systems, you might find me{' '}
+              When I&apos;m not building AI systems, you might find me{' '}
               <span className="text-accent font-medium">slacklining</span> — balancing on a
-              narrow webbing suspended between two points. It's a great way to practice focus,
+              narrow webbing suspended between two points. It&apos;s a great way to practice focus,
               patience, and maintaining equilibrium, skills that translate surprisingly well to
               software engineering!
             </p>

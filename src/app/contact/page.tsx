@@ -34,7 +34,7 @@ export default function Contact() {
         >
           <h1 className="text-4xl md:text-5xl font-bold mb-6">Get in Touch</h1>
           <p className="text-text-secondary text-lg max-w-2xl mx-auto">
-            I'm always interested in hearing about new opportunities, collaborations, or
+            I&apos;m always interested in hearing about new opportunities, collaborations, or
             just chatting about AI, software engineering, and technology.
           </p>
         </motion.div>
