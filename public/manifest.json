@@ -1,0 +1,17 @@
+{
+  "name": "Aleric Cusher - AI Engineer",
+  "short_name": "Aleric Cusher",
+  "description": "AI Engineer specializing in building production-ready LLM features",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0f172a",
+  "theme_color": "#0f172a",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
 import "./globals.css";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
@@ -8,6 +8,7 @@ export const metadata: Metadata = {
 	description: "AI Engineer specializing in building production-ready LLM features. Expert in prompt engineering, model selection, and full-stack development.",
 	authors: [{ name: "Aleric Cusher" }],
 	keywords: ["AI Engineer", "LLM", "Machine Learning", "Prompt Engineering", "Full Stack Developer", "Databricks", "Python", "React"],
+	manifest: "/manifest.json",
 	openGraph: {
 		type: "website",
 		url: "https://alericcusher.pages.dev/",
@@ -19,6 +20,9 @@ export const metadata: Metadata = {
 		title: "Aleric Cusher | AI Engineer",
 		description: "AI Engineer specializing in building production-ready LLM features. Expert in prompt engineering, model selection, and full-stack development.",
 	},
+};
+
+export const viewport: Viewport = {
 	themeColor: "#0f172a",
 };
 
